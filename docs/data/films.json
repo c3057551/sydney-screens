@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-28T12:00+11:00",
+ "generated_at": "2026-11-29T10:19+11:00",
  "sources": [
   {
    "id": "ritz",
    "name": "Ritz Randwick",
    "short": "Ritz",
    "ok": true,
-   "fetched_at": "2026-11-28T11:59+11:00",
-   "films": 190
+   "fetched_at": "2026-11-29T10:17+11:00",
+   "films": 188
   },
   {
    "id": "orpheum",
@@ -32,7 +32,7 @@
    "name": "Palace Norton St Leichhardt",
    "short": "Norton St",
    "ok": false,
-   "error": "404 Client Error: Not Found for url: https://www.flicks.com.au/cinema/palace-cinema-norton-street-leichhardt/",
+   "error": "HTTPSConnectionPool(host='www.flicks.com.au', port=443): Read timed out. (read timeout=30)",
    "fetched_at": "",
    "films": 0
   },
@@ -41,7 +41,7 @@
    "name": "Palace Central Chippendale",
    "short": "Central",
    "ok": false,
-   "error": "404 Client Error: Not Found for url: https://www.flicks.com.au/cinema/palace-central/",
+   "error": "HTTPSConnectionPool(host='www.flicks.com.au', port=443): Read timed out. (read timeout=30)",
    "fetched_at": "",
    "films": 0
   },
@@ -106,6 +106,17 @@
    "group": "dune part three"
   },
   {
+   "title": "Disney\u2019s Hexed",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/disneys-hexed",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "disneys hexed"
+  },
+  {
    "title": "Focker-in-Law",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/focker-in-law",
@@ -115,39 +126,6 @@
    "coming_soon": true,
    "sessions": [],
    "group": "focker in law"
-  },
-  {
-   "title": "The Fox",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/the-fox",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "the fox"
-  },
-  {
-   "title": "Hamilton",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/hamilton-2020",
-   "poster": "",
-   "rating": "",
-   "year": 2020,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "hamilton"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/hamilton-2020/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
   },
   {
    "title": "Four Weddings and a Funeral",
