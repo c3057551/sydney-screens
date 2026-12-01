@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-30T10:39+11:00",
+ "generated_at": "2026-12-01T19:17+11:00",
  "sources": [
   {
    "id": "ritz",
    "name": "Ritz Randwick",
    "short": "Ritz",
    "ok": true,
-   "fetched_at": "2026-11-30T10:39+11:00",
-   "films": 188
+   "fetched_at": "2026-12-01T19:17+11:00",
+   "films": 190
   },
   {
    "id": "orpheum",
@@ -117,37 +117,15 @@
    "group": "focker in law"
   },
   {
-   "title": "The Fox",
+   "title": "The Hunger Games: Sunrise on the Reaping",
    "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/the-fox",
+   "url": "https://www.ritzcinemas.com.au/movies/the-hunger-games-sunrise-on-the-reaping",
    "poster": "",
    "rating": "",
    "year": null,
    "coming_soon": true,
    "sessions": [],
-   "group": "the fox"
-  },
-  {
-   "title": "Four Weddings and a Funeral",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/four-weddings-and-a-funeral-1994",
-   "poster": "",
-   "rating": "",
-   "year": 1994,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "four weddings and a funeral"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/four-weddings-and-a-funeral-1994/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
+   "group": "the hunger games sunrise on the reaping"
   },
   {
    "title": "Above the Below",
@@ -1228,6 +1206,28 @@
    "group": "add reminder"
   },
   {
+   "title": "NT Live: Hay Fever",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/nt-live-hay-fever",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "nt live hay fever"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/nt-live-hay-fever/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
    "title": "Paper Tiger",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/paper-tiger",
@@ -1558,7 +1558,7 @@
    "group": "add reminder"
   },
   {
-   "title": "NT LIVE: The Motive and the Cue",
+   "title": "NT Live: The Motive and the Cue",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/nt-live-the-motive-and-the-cue",
    "poster": "",
@@ -1726,6 +1726,28 @@
    "title": "Add Reminder",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/api/movies/gatto/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "NT Live: Strong is the New Pretty",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/nt-live-strong-is-the-new-pretty",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "nt live strong is the new pretty"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/nt-live-strong-is-the-new-pretty/reminder.ics",
    "poster": "",
    "rating": "",
    "year": null,
