@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-01T19:17+11:00",
+ "generated_at": "2026-12-03T01:50+11:00",
  "sources": [
   {
    "id": "ritz",
    "name": "Ritz Randwick",
    "short": "Ritz",
    "ok": true,
-   "fetched_at": "2026-12-01T19:17+11:00",
-   "films": 190
+   "fetched_at": "2026-12-03T01:50+11:00",
+   "films": 174
   },
   {
    "id": "orpheum",
@@ -106,50 +106,6 @@
    "group": "dune part three"
   },
   {
-   "title": "Focker-in-Law",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/focker-in-law",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "focker in law"
-  },
-  {
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/the-hunger-games-sunrise-on-the-reaping",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "the hunger games sunrise on the reaping"
-  },
-  {
-   "title": "Above the Below",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/above-the-below",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "above the below"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/above-the-below/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
-  },
-  {
    "title": "Behemoth!",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/behemoth",
@@ -161,147 +117,15 @@
    "group": "behemoth"
   },
   {
-   "title": "Add Reminder",
+   "title": "Focker-in-Law",
    "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/behemoth/reminder.ics",
+   "url": "https://www.ritzcinemas.com.au/movies/focker-in-law",
    "poster": "",
    "rating": "",
    "year": null,
    "coming_soon": true,
    "sessions": [],
-   "group": "add reminder"
-  },
-  {
-   "title": "Boss Cat",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/boss-cat",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "boss cat"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/boss-cat/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
-  },
-  {
-   "title": "Little Monsters 2",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/little-monsters-2",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "little monsters 2"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/little-monsters-2/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
-  },
-  {
-   "title": "The Dead Zone",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/the-dead-zone-1983",
-   "poster": "",
-   "rating": "",
-   "year": 1983,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "the dead zone"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/the-dead-zone-1983/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
-  },
-  {
-   "title": "The Money Maker",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/the-money-maker",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "the money maker"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/the-money-maker/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
-  },
-  {
-   "title": "The Uprising",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/the-uprising",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "the uprising"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/the-uprising/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
-  },
-  {
-   "title": "Violent Night 2",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/violent-night-2",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "violent night 2"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/violent-night-2/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
+   "group": "focker in law"
   },
   {
    "title": "35mm Taxi Driver",
