@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-03T01:50+11:00",
+ "generated_at": "2026-12-04T06:16+11:00",
  "sources": [
   {
    "id": "ritz",
    "name": "Ritz Randwick",
    "short": "Ritz",
    "ok": true,
-   "fetched_at": "2026-12-03T01:50+11:00",
-   "films": 174
+   "fetched_at": "2026-12-04T06:16+11:00",
+   "films": 176
   },
   {
    "id": "orpheum",
@@ -117,37 +117,15 @@
    "group": "behemoth"
   },
   {
-   "title": "Focker-in-Law",
+   "title": "The Hunger Games: Sunrise on the Reaping",
    "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/focker-in-law",
+   "url": "https://www.ritzcinemas.com.au/movies/the-hunger-games-sunrise-on-the-reaping",
    "poster": "",
    "rating": "",
    "year": null,
    "coming_soon": true,
    "sessions": [],
-   "group": "focker in law"
-  },
-  {
-   "title": "35mm Taxi Driver",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/35mm-taxi-driver-1976",
-   "poster": "",
-   "rating": "",
-   "year": 1976,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "taxi driver"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-taxi-driver-1976/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
+   "group": "the hunger games sunrise on the reaping"
   },
   {
    "title": "Cinderella",
@@ -1250,28 +1228,6 @@
    "group": "add reminder"
   },
   {
-   "title": "Mr. Irrelevant",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/mr-irrelevant",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "mr irrelevant"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/mr-irrelevant/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
-  },
-  {
    "title": "Narnia: The Magician's Nephew",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/narnia-the-magicians-nephew",
@@ -1536,6 +1492,28 @@
    "group": "add reminder"
   },
   {
+   "title": "Anatomy of a Murder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/anatomy-of-a-murder-1959",
+   "poster": "",
+   "rating": "",
+   "year": 1959,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "anatomy of a murder"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/anatomy-of-a-murder-1959/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
    "title": "Gatto",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/gatto",
@@ -1594,6 +1572,28 @@
    "title": "Add Reminder",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/api/movies/the-thomas-crown-affair/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "The Stranger",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/the-stranger-1946",
+   "poster": "",
+   "rating": "",
+   "year": 1946,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "the stranger"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/the-stranger-1946/reminder.ics",
    "poster": "",
    "rating": "",
    "year": null,
@@ -1682,6 +1682,28 @@
    "title": "Add Reminder",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/api/movies/met-opera-la-fanciulla-del-west/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "The Best Years of Our Lives",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/the-best-years-of-our-lives-1946",
+   "poster": "",
+   "rating": "",
+   "year": 1946,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "the best years of our lives"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/the-best-years-of-our-lives-1946/reminder.ics",
    "poster": "",
    "rating": "",
    "year": null,
