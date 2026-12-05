@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-05T11:34+11:00",
+ "generated_at": "2026-12-06T10:46+11:00",
  "sources": [
   {
    "id": "ritz",
    "name": "Ritz Randwick",
    "short": "Ritz",
    "ok": true,
-   "fetched_at": "2026-12-05T11:34+11:00",
-   "films": 174
+   "fetched_at": "2026-12-06T10:46+11:00",
+   "films": 172
   },
   {
    "id": "orpheum",
@@ -106,17 +106,6 @@
    "group": "dune part three"
   },
   {
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/the-hunger-games-sunrise-on-the-reaping",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "the hunger games sunrise on the reaping"
-  },
-  {
    "title": "Behemoth!",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/behemoth",
@@ -128,26 +117,15 @@
    "group": "behemoth"
   },
   {
-   "title": "My Fair Lady",
+   "title": "The Hunger Games: Sunrise on the Reaping",
    "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/my-fair-lady-1964",
-   "poster": "",
-   "rating": "",
-   "year": 1964,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "my fair lady"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/my-fair-lady-1964/reminder.ics",
+   "url": "https://www.ritzcinemas.com.au/movies/the-hunger-games-sunrise-on-the-reaping",
    "poster": "",
    "rating": "",
    "year": null,
    "coming_soon": true,
    "sessions": [],
-   "group": "add reminder"
+   "group": "the hunger games sunrise on the reaping"
   },
   {
    "title": "Shakespeare in Love",
