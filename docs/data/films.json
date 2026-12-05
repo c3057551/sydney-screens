@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-04T06:16+11:00",
+ "generated_at": "2026-12-05T11:34+11:00",
  "sources": [
   {
    "id": "ritz",
    "name": "Ritz Randwick",
    "short": "Ritz",
    "ok": true,
-   "fetched_at": "2026-12-04T06:16+11:00",
-   "films": 176
+   "fetched_at": "2026-12-05T11:34+11:00",
+   "films": 174
   },
   {
    "id": "orpheum",
@@ -106,17 +106,6 @@
    "group": "dune part three"
   },
   {
-   "title": "Behemoth!",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/behemoth",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "behemoth"
-  },
-  {
    "title": "The Hunger Games: Sunrise on the Reaping",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/the-hunger-games-sunrise-on-the-reaping",
@@ -128,92 +117,15 @@
    "group": "the hunger games sunrise on the reaping"
   },
   {
-   "title": "Cinderella",
+   "title": "Behemoth!",
    "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/cinderella-1950",
-   "poster": "",
-   "rating": "",
-   "year": 1950,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "cinderella"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/cinderella-1950/reminder.ics",
+   "url": "https://www.ritzcinemas.com.au/movies/behemoth",
    "poster": "",
    "rating": "",
    "year": null,
    "coming_soon": true,
    "sessions": [],
-   "group": "add reminder"
-  },
-  {
-   "title": "Hard Boiled",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/hard-boiled-1992",
-   "poster": "",
-   "rating": "",
-   "year": 1992,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "hard boiled"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/hard-boiled-1992/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
-  },
-  {
-   "title": "Heated Rivalry \u2013 A Special Marathon Event",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/heated-rivalry-season-one-marathon",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "heated rivalry a special marathon event"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/heated-rivalry-season-one-marathon/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
-  },
-  {
-   "title": "Mildred Pierce",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/mildred-pierce-1945",
-   "poster": "",
-   "rating": "",
-   "year": 1945,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "mildred pierce"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/mildred-pierce-1945/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
+   "group": "behemoth"
   },
   {
    "title": "My Fair Lady",
@@ -898,28 +810,6 @@
    "group": "add reminder"
   },
   {
-   "title": "The Beekeeper 2",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/the-beekeeper-2",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "the beekeeper 2"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/the-beekeeper-2/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
-  },
-  {
    "title": "EXHIBITION ON SCREEN: Renoir & Love",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/exhibition-on-screen-renoir-love",
@@ -1110,6 +1000,28 @@
    "title": "Add Reminder",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/api/movies/a-talent-for-murder/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "All of a Sudden",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/all-of-a-sudden",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "all of a sudden"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/all-of-a-sudden/reminder.ics",
    "poster": "",
    "rating": "",
    "year": null,
@@ -1338,7 +1250,7 @@
    "group": "add reminder"
   },
   {
-   "title": "NT Live: The Motive and the Cue",
+   "title": "NT LIVE: The Motive and the Cue",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/nt-live-the-motive-and-the-cue",
    "poster": "",
@@ -1558,6 +1470,28 @@
    "group": "add reminder"
   },
   {
+   "title": "Queen at Sea",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/queen-at-sea",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "queen at sea"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/queen-at-sea/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
    "title": "The Thomas Crown Affair",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/the-thomas-crown-affair",
@@ -1646,6 +1580,28 @@
    "group": "add reminder"
   },
   {
+   "title": "The Echo Chamber",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/the-echo-chamber",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "the echo chamber"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/the-echo-chamber/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
    "title": "The Exorcist: Martyrs",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/the-exorcist-martyrs",
@@ -1704,28 +1660,6 @@
    "title": "Add Reminder",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/api/movies/the-best-years-of-our-lives-1946/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
-  },
-  {
-   "title": "The Echo Chamber",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/the-echo-chamber",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "the echo chamber"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/the-echo-chamber/reminder.ics",
    "poster": "",
    "rating": "",
    "year": null,
@@ -1858,6 +1792,28 @@
    "title": "Add Reminder",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/api/movies/not-alone/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "Cliffhanger",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/cliffhanger",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "cliffhanger"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/cliffhanger/reminder.ics",
    "poster": "",
    "rating": "",
    "year": null,
@@ -2012,6 +1968,28 @@
    "title": "Add Reminder",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/api/movies/met-opera-parsifal/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "Charlie vs. the Chocolate Factory",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/charlie-vs-the-chocolate-factory",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "charlie vs the chocolate factory"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/charlie-vs-the-chocolate-factory/reminder.ics",
    "poster": "",
    "rating": "",
    "year": null,
