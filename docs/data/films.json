@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-07T10:52+11:00",
+ "generated_at": "2026-12-08T16:57+11:00",
  "sources": [
   {
    "id": "ritz",
    "name": "Ritz Randwick",
    "short": "Ritz",
    "ok": true,
-   "fetched_at": "2026-12-07T10:51+11:00",
-   "films": 172
+   "fetched_at": "2026-12-08T16:57+11:00",
+   "films": 176
   },
   {
    "id": "orpheum",
@@ -106,17 +106,6 @@
    "group": "dune part three"
   },
   {
-   "title": "Behemoth!",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/behemoth",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "behemoth"
-  },
-  {
    "title": "The Hunger Games: Sunrise on the Reaping",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/the-hunger-games-sunrise-on-the-reaping",
@@ -128,26 +117,15 @@
    "group": "the hunger games sunrise on the reaping"
   },
   {
-   "title": "Shakespeare in Love",
+   "title": "Behemoth!",
    "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/shakespeare-in-love-1998",
-   "poster": "",
-   "rating": "",
-   "year": 1998,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "shakespeare in love"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/shakespeare-in-love-1998/reminder.ics",
+   "url": "https://www.ritzcinemas.com.au/movies/behemoth",
    "poster": "",
    "rating": "",
    "year": null,
    "coming_soon": true,
    "sessions": [],
-   "group": "add reminder"
+   "group": "behemoth"
   },
   {
    "title": "Drax",
@@ -238,6 +216,28 @@
    "group": "add reminder"
   },
   {
+   "title": "The Further Mis-Adventures of Cliff Booth",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/the-further-mis-adventures-of-cliff-booth",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "the further mis adventures of cliff booth"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/the-further-mis-adventures-of-cliff-booth/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
    "title": "Yesterday Island",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/yesterday-island",
@@ -296,6 +296,28 @@
    "title": "Add Reminder",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/api/movies/blow-out-1981/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "Home Alone",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/home-alone-1990",
+   "poster": "",
+   "rating": "",
+   "year": 1990,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "home alone"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/home-alone-1990/reminder.ics",
    "poster": "",
    "rating": "",
    "year": null,
@@ -428,6 +450,28 @@
    "title": "Add Reminder",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/api/movies/dead-ringers-1988/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "It's a Wonderful Life",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/its-a-wonderful-life-1946",
+   "poster": "",
+   "rating": "",
+   "year": 1946,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "it s a wonderful life"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/its-a-wonderful-life-1946/reminder.ics",
    "poster": "",
    "rating": "",
    "year": null,
@@ -986,28 +1030,6 @@
    "group": "add reminder"
   },
   {
-   "title": "All of a Sudden",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/all-of-a-sudden",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "all of a sudden"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/all-of-a-sudden/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
-  },
-  {
    "title": "Remain",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/remain",
@@ -1110,6 +1132,28 @@
    "title": "Add Reminder",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/api/movies/met-opera-samson-et-dalila/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "All of a Sudden",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/all-of-a-sudden",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "all of a sudden"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/all-of-a-sudden/reminder.ics",
    "poster": "",
    "rating": "",
    "year": null,
