@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-10T18:19+11:00",
+ "generated_at": "2026-12-11T19:52+11:00",
  "sources": [
   {
    "id": "ritz",
    "name": "Ritz Randwick",
    "short": "Ritz",
    "ok": true,
-   "fetched_at": "2026-12-10T18:18+11:00",
-   "films": 166
+   "fetched_at": "2026-12-11T19:50+11:00",
+   "films": 194
   },
   {
    "id": "orpheum",
@@ -32,7 +32,7 @@
    "name": "Palace Norton St Leichhardt",
    "short": "Norton St",
    "ok": false,
-   "error": "404 Client Error: Not Found for url: https://www.flicks.com.au/cinema/palace-cinema-norton-street-leichhardt/",
+   "error": "HTTPSConnectionPool(host='www.flicks.com.au', port=443): Read timed out. (read timeout=30)",
    "fetched_at": "",
    "films": 0
   },
@@ -41,7 +41,7 @@
    "name": "Palace Central Chippendale",
    "short": "Central",
    "ok": false,
-   "error": "404 Client Error: Not Found for url: https://www.flicks.com.au/cinema/palace-central/",
+   "error": "HTTPSConnectionPool(host='www.flicks.com.au', port=443): Read timed out. (read timeout=30)",
    "fetched_at": "",
    "films": 0
   },
@@ -50,7 +50,7 @@
    "name": "Chauvel Cinema Paddington",
    "short": "Chauvel",
    "ok": false,
-   "error": "404 Client Error: Not Found for url: https://www.flicks.com.au/cinema/chauvel-cinema-paddington/",
+   "error": "HTTPSConnectionPool(host='www.flicks.com.au', port=443): Read timed out. (read timeout=30)",
    "fetched_at": "",
    "films": 0
   },
@@ -68,7 +68,7 @@
    "name": "Golden Age Cinema & Bar",
    "short": "Golden Age",
    "ok": false,
-   "error": "404 Client Error: Not Found for url: https://www.flicks.com.au/cinema/golden-age-cinema-and-bar/",
+   "error": "HTTPSConnectionPool(host='www.flicks.com.au', port=443): Read timed out. (read timeout=30)",
    "fetched_at": "",
    "films": 0
   },
@@ -77,7 +77,7 @@
    "name": "Event Cinemas George St",
    "short": "Event Geo St",
    "ok": false,
-   "error": "404 Client Error: Not Found for url: https://www.flicks.com.au/cinema/event-cinemas-george-st/",
+   "error": "HTTPSConnectionPool(host='www.flicks.com.au', port=443): Read timed out. (read timeout=30)",
    "fetched_at": "",
    "films": 0
   }
@@ -126,28 +126,6 @@
    "coming_soon": true,
    "sessions": [],
    "group": "you can see everything"
-  },
-  {
-   "title": "35mm Pan's Labyrinth",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/35mm-pans-labyrinth-2006",
-   "poster": "",
-   "rating": "",
-   "year": 2006,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "pan s labyrinth"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-pans-labyrinth-2006/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
   },
   {
    "title": "Blow Out",
@@ -1096,6 +1074,28 @@
    "group": "add reminder"
   },
   {
+   "title": "The Princess Bride",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/the-princess-bride-1987",
+   "poster": "",
+   "rating": "",
+   "year": 1987,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "the princess bride"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/the-princess-bride-1987/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
    "title": "Bunker",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/bunker",
@@ -1558,6 +1558,28 @@
    "group": "add reminder"
   },
   {
+   "title": "The NeverEnding Story",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/the-neverending-story-1984",
+   "poster": "",
+   "rating": "",
+   "year": 1984,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "the neverending story"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/the-neverending-story-1984/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
    "title": "Chili Finger",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/chili-finger",
@@ -1668,6 +1690,50 @@
    "group": "add reminder"
   },
   {
+   "title": "Monsters, Inc.",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/monsters-inc-2001",
+   "poster": "",
+   "rating": "",
+   "year": 2001,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "monsters inc"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/monsters-inc-2001/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "Paddington",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/paddington-2014",
+   "poster": "",
+   "rating": "",
+   "year": 2014,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "paddington"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/paddington-2014/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
    "title": "Not Alone",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/not-alone",
@@ -1704,6 +1770,28 @@
    "title": "Add Reminder",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/api/movies/cliffhanger/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "Hercules",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/hercules-1997",
+   "poster": "",
+   "rating": "",
+   "year": 1997,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "hercules"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/hercules-1997/reminder.ics",
    "poster": "",
    "rating": "",
    "year": null,
@@ -1778,6 +1866,28 @@
    "group": "add reminder"
   },
   {
+   "title": "Cars",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/cars-2006",
+   "poster": "",
+   "rating": "",
+   "year": 2006,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "cars"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/cars-2006/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
    "title": "EXHIBITION ON SCREEN: Monet",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/exhibition-on-screen-monet",
@@ -1822,6 +1932,28 @@
    "group": "add reminder"
   },
   {
+   "title": "Beauty and the Beast",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/beauty-and-the-beast-1991",
+   "poster": "",
+   "rating": "",
+   "year": 1991,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "beauty and the beast"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/beauty-and-the-beast-1991/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
    "title": "Met Opera: Manon",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/met-opera-manon",
@@ -1836,6 +1968,50 @@
    "title": "Add Reminder",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/api/movies/met-opera-manon/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "Paddington 2",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/paddington-2-2017",
+   "poster": "",
+   "rating": "",
+   "year": 2017,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "paddington 2"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/paddington-2-2017/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "E.T. the Extra-Terrestrial",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/et-the-extra-terrestrial-1982",
+   "poster": "",
+   "rating": "",
+   "year": 1982,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "e t the extra terrestrial"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/et-the-extra-terrestrial-1982/reminder.ics",
    "poster": "",
    "rating": "",
    "year": null,
@@ -1888,6 +2064,116 @@
    "group": "add reminder"
   },
   {
+   "title": "Ratatouille",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/ratatouille-2007",
+   "poster": "",
+   "rating": "",
+   "year": 2007,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "ratatouille"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/ratatouille-2007/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "The Princess Diaries",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/the-princess-diaries-2001",
+   "poster": "",
+   "rating": "",
+   "year": 2001,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "the princess diaries"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/the-princess-diaries-2001/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "The Goonies",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/the-goonies-1985",
+   "poster": "",
+   "rating": "",
+   "year": 1985,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "the goonies"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/the-goonies-1985/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "The Iron Giant",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/the-iron-giant-1999",
+   "poster": "",
+   "rating": "",
+   "year": 1999,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "the iron giant"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/the-iron-giant-1999/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "Kiki's Delivery Service",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/kikis-delivery-service-1989",
+   "poster": "",
+   "rating": "",
+   "year": 1989,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "kiki s delivery service"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/kikis-delivery-service-1989/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
    "title": "Charlie vs. the Chocolate Factory",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/charlie-vs-the-chocolate-factory",
@@ -1902,6 +2188,28 @@
    "title": "Add Reminder",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/api/movies/charlie-vs-the-chocolate-factory/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "The Emperor's New Groove",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/the-emperors-new-groove-2000",
+   "poster": "",
+   "rating": "",
+   "year": 2000,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "the emperor s new groove"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/the-emperors-new-groove-2000/reminder.ics",
    "poster": "",
    "rating": "",
    "year": null,
