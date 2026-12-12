@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-11T19:52+11:00",
+ "generated_at": "2026-12-12T20:07+11:00",
  "sources": [
   {
    "id": "ritz",
    "name": "Ritz Randwick",
    "short": "Ritz",
    "ok": true,
-   "fetched_at": "2026-12-11T19:50+11:00",
-   "films": 194
+   "fetched_at": "2026-12-12T20:06+11:00",
+   "films": 189
   },
   {
    "id": "orpheum",
@@ -32,7 +32,7 @@
    "name": "Palace Norton St Leichhardt",
    "short": "Norton St",
    "ok": false,
-   "error": "HTTPSConnectionPool(host='www.flicks.com.au', port=443): Read timed out. (read timeout=30)",
+   "error": "404 Client Error: Not Found for url: https://www.flicks.com.au/cinema/palace-cinema-norton-street-leichhardt/",
    "fetched_at": "",
    "films": 0
   },
@@ -41,7 +41,7 @@
    "name": "Palace Central Chippendale",
    "short": "Central",
    "ok": false,
-   "error": "HTTPSConnectionPool(host='www.flicks.com.au', port=443): Read timed out. (read timeout=30)",
+   "error": "404 Client Error: Not Found for url: https://www.flicks.com.au/cinema/palace-central/",
    "fetched_at": "",
    "films": 0
   },
@@ -50,7 +50,7 @@
    "name": "Chauvel Cinema Paddington",
    "short": "Chauvel",
    "ok": false,
-   "error": "HTTPSConnectionPool(host='www.flicks.com.au', port=443): Read timed out. (read timeout=30)",
+   "error": "404 Client Error: Not Found for url: https://www.flicks.com.au/cinema/chauvel-cinema-paddington/",
    "fetched_at": "",
    "films": 0
   },
@@ -68,7 +68,7 @@
    "name": "Golden Age Cinema & Bar",
    "short": "Golden Age",
    "ok": false,
-   "error": "HTTPSConnectionPool(host='www.flicks.com.au', port=443): Read timed out. (read timeout=30)",
+   "error": "404 Client Error: Not Found for url: https://www.flicks.com.au/cinema/golden-age-cinema-and-bar/",
    "fetched_at": "",
    "films": 0
   },
@@ -77,7 +77,7 @@
    "name": "Event Cinemas George St",
    "short": "Event Geo St",
    "ok": false,
-   "error": "HTTPSConnectionPool(host='www.flicks.com.au', port=443): Read timed out. (read timeout=30)",
+   "error": "404 Client Error: Not Found for url: https://www.flicks.com.au/cinema/event-cinemas-george-st/",
    "fetched_at": "",
    "films": 0
   }
@@ -106,6 +106,17 @@
    "group": "dune part three"
   },
   {
+   "title": "Werwulf",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/werwulf",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "werwulf"
+  },
+  {
    "title": "The Hunger Games: Sunrise on the Reaping",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/the-hunger-games-sunrise-on-the-reaping",
@@ -115,61 +126,6 @@
    "coming_soon": true,
    "sessions": [],
    "group": "the hunger games sunrise on the reaping"
-  },
-  {
-   "title": "You Can See Everything",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/you-can-see-everything",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "you can see everything"
-  },
-  {
-   "title": "Blow Out",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/blow-out-1981",
-   "poster": "",
-   "rating": "",
-   "year": 1981,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "blow out"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/blow-out-1981/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
-  },
-  {
-   "title": "Home Alone",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/home-alone-1990",
-   "poster": "",
-   "rating": "",
-   "year": 1990,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "home alone"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/home-alone-1990/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
   },
   {
    "title": "The Muppet Christmas Carol",
@@ -544,17 +500,6 @@
    "coming_soon": true,
    "sessions": [],
    "group": "add reminder"
-  },
-  {
-   "title": "Werwulf",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/werwulf",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "werwulf"
   },
   {
    "title": "Add Reminder",
