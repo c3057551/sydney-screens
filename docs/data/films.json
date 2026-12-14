@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-13T18:16+11:00",
+ "generated_at": "2026-12-14T18:21+11:00",
  "sources": [
   {
    "id": "ritz",
    "name": "Ritz Randwick",
    "short": "Ritz",
    "ok": true,
-   "fetched_at": "2026-12-13T18:16+11:00",
+   "fetched_at": "2026-12-14T18:20+11:00",
    "films": 187
   },
   {
@@ -23,7 +23,7 @@
    "name": "Palace Moore Park (ex-Verona)",
    "short": "Palace MP",
    "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.flicks.com.au/cinema/palace-moore-park/",
+   "error": "flicks: no films parsed for slug 'palace-moore-park'",
    "fetched_at": "",
    "films": 0
   },
@@ -32,7 +32,7 @@
    "name": "Palace Norton St Leichhardt",
    "short": "Norton St",
    "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.flicks.com.au/cinema/palace-cinema-norton-street-leichhardt/",
+   "error": "404 Client Error: Not Found for url: https://www.flicks.com.au/cinema/palace-cinema-norton-street-leichhardt/",
    "fetched_at": "",
    "films": 0
   },
@@ -41,7 +41,7 @@
    "name": "Palace Central Chippendale",
    "short": "Central",
    "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.flicks.com.au/cinema/palace-central/",
+   "error": "404 Client Error: Not Found for url: https://www.flicks.com.au/cinema/palace-central/",
    "fetched_at": "",
    "films": 0
   },
@@ -50,7 +50,7 @@
    "name": "Chauvel Cinema Paddington",
    "short": "Chauvel",
    "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.flicks.com.au/cinema/chauvel-cinema-paddington/",
+   "error": "404 Client Error: Not Found for url: https://www.flicks.com.au/cinema/chauvel-cinema-paddington/",
    "fetched_at": "",
    "films": 0
   },
@@ -59,7 +59,7 @@
    "name": "Dendy Newtown",
    "short": "Dendy",
    "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.flicks.com.au/cinema/dendy-newtown/",
+   "error": "flicks: no films parsed for slug 'dendy-newtown'",
    "fetched_at": "",
    "films": 0
   },
@@ -68,7 +68,7 @@
    "name": "Golden Age Cinema & Bar",
    "short": "Golden Age",
    "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.flicks.com.au/cinema/golden-age-cinema-and-bar/",
+   "error": "404 Client Error: Not Found for url: https://www.flicks.com.au/cinema/golden-age-cinema-and-bar/",
    "fetched_at": "",
    "films": 0
   },
@@ -77,7 +77,7 @@
    "name": "Event Cinemas George St",
    "short": "Event Geo St",
    "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.flicks.com.au/cinema/event-cinemas-george-st/",
+   "error": "404 Client Error: Not Found for url: https://www.flicks.com.au/cinema/event-cinemas-george-st/",
    "fetched_at": "",
    "films": 0
   }
@@ -106,17 +106,6 @@
    "group": "dune part three"
   },
   {
-   "title": "Werwulf",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/werwulf",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "werwulf"
-  },
-  {
    "title": "The Hunger Games: Sunrise on the Reaping",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/the-hunger-games-sunrise-on-the-reaping",
@@ -126,6 +115,17 @@
    "coming_soon": true,
    "sessions": [],
    "group": "the hunger games sunrise on the reaping"
+  },
+  {
+   "title": "Werwulf",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/werwulf",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "werwulf"
   },
   {
    "title": "The Holiday",
@@ -623,28 +623,6 @@
    "group": "add reminder"
   },
   {
-   "title": "Fjord",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/fjord",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "fjord"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/fjord/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
-  },
-  {
    "title": "Ice Age: Boiling Point",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/ice-age-boiling-point",
@@ -725,6 +703,28 @@
    "title": "Add Reminder",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/api/movies/elsinore/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "Fjord",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/fjord",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "fjord"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/fjord/reminder.ics",
    "poster": "",
    "rating": "",
    "year": null,
@@ -1085,20 +1085,20 @@
    "group": "add reminder"
   },
   {
-   "title": "Star Wars (1977) 50th Anniversary",
+   "title": "Star Wars 1977",
    "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/star-wars-1977-50th-anniversary",
+   "url": "https://www.ritzcinemas.com.au/movies/star-wars-1977",
    "poster": "",
    "rating": "",
    "year": null,
    "coming_soon": true,
    "sessions": [],
-   "group": "star wars 50th anniversary"
+   "group": "star wars 1977"
   },
   {
    "title": "Add Reminder",
    "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/star-wars-1977-50th-anniversary/reminder.ics",
+   "url": "https://www.ritzcinemas.com.au/api/movies/star-wars-1977/reminder.ics",
    "poster": "",
    "rating": "",
    "year": null,
