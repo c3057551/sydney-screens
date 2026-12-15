@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-14T18:21+11:00",
+ "generated_at": "2026-12-16T00:40+11:00",
  "sources": [
   {
    "id": "ritz",
    "name": "Ritz Randwick",
    "short": "Ritz",
    "ok": true,
-   "fetched_at": "2026-12-14T18:20+11:00",
-   "films": 187
+   "fetched_at": "2026-12-16T00:39+11:00",
+   "films": 182
   },
   {
    "id": "orpheum",
@@ -126,61 +126,6 @@
    "coming_soon": true,
    "sessions": [],
    "group": "werwulf"
-  },
-  {
-   "title": "The Holiday",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/the-holiday-2006",
-   "poster": "",
-   "rating": "",
-   "year": 2006,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "the holiday"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/the-holiday-2006/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
-  },
-  {
-   "title": "Die Hard",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/die-hard-1988",
-   "poster": "",
-   "rating": "",
-   "year": 1988,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "die hard"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/die-hard-1988/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/dune-part-three/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
   },
   {
    "title": "Add Reminder",
