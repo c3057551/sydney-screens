@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-16T00:40+11:00",
+ "generated_at": "2026-12-16T19:21+11:00",
  "sources": [
   {
    "id": "ritz",
    "name": "Ritz Randwick",
    "short": "Ritz",
    "ok": true,
-   "fetched_at": "2026-12-16T00:39+11:00",
+   "fetched_at": "2026-12-16T19:20+11:00",
    "films": 182
   },
   {
@@ -106,17 +106,6 @@
    "group": "dune part three"
   },
   {
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/the-hunger-games-sunrise-on-the-reaping",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "the hunger games sunrise on the reaping"
-  },
-  {
    "title": "Werwulf",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/werwulf",
@@ -126,6 +115,17 @@
    "coming_soon": true,
    "sessions": [],
    "group": "werwulf"
+  },
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/the-hunger-games-sunrise-on-the-reaping",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "the hunger games sunrise on the reaping"
   },
   {
    "title": "Add Reminder",
@@ -337,7 +337,7 @@
    "group": "add reminder"
   },
   {
-   "title": "The Angry Birds 3",
+   "title": "The Angry Birds Movie 3",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/the-angry-birds-3",
    "poster": "",
@@ -345,7 +345,7 @@
    "year": null,
    "coming_soon": true,
    "sessions": [],
-   "group": "the angry birds 3"
+   "group": "the angry birds movie 3"
   },
   {
    "title": "Add Reminder",
@@ -436,6 +436,28 @@
    "group": "add reminder"
   },
   {
+   "title": "Coward",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/coward",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "coward"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/coward/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
    "title": "Ink",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/ink",
@@ -494,6 +516,28 @@
    "title": "Add Reminder",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/api/movies/club-kid/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "Prima Facie",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/prima-facie",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "prima facie"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/prima-facie/reminder.ics",
    "poster": "",
    "rating": "",
    "year": null,
@@ -722,28 +766,6 @@
    "group": "add reminder"
   },
   {
-   "title": "Prima Facie",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/prima-facie",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "prima facie"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/prima-facie/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
-  },
-  {
    "title": "Remain",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/remain",
@@ -934,28 +956,6 @@
    "title": "Add Reminder",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/api/movies/the-comeback-king/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
-  },
-  {
-   "title": "The Princess Bride",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/the-princess-bride-1987",
-   "poster": "",
-   "rating": "",
-   "year": 1987,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "the princess bride"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/the-princess-bride-1987/reminder.ics",
    "poster": "",
    "rating": "",
    "year": null,
