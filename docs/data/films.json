@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-16T19:21+11:00",
+ "generated_at": "2026-12-17T10:44+11:00",
  "sources": [
   {
    "id": "ritz",
    "name": "Ritz Randwick",
    "short": "Ritz",
    "ok": true,
-   "fetched_at": "2026-12-16T19:20+11:00",
-   "films": 182
+   "fetched_at": "2026-12-17T10:43+11:00",
+   "films": 177
   },
   {
    "id": "orpheum",
@@ -126,61 +126,6 @@
    "coming_soon": true,
    "sessions": [],
    "group": "the hunger games sunrise on the reaping"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/avengers-doomsday/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
-  },
-  {
-   "title": "Carol",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/carol-2015",
-   "poster": "",
-   "rating": "",
-   "year": 2015,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "carol"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/carol-2015/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
-  },
-  {
-   "title": "Dead Ringers",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/dead-ringers-1988",
-   "poster": "",
-   "rating": "",
-   "year": 1988,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "dead ringers"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/dead-ringers-1988/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
   },
   {
    "title": "It's a Wonderful Life",
