@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-17T10:44+11:00",
+ "generated_at": "2026-12-18T08:44+11:00",
  "sources": [
   {
    "id": "ritz",
    "name": "Ritz Randwick",
    "short": "Ritz",
    "ok": true,
-   "fetched_at": "2026-12-17T10:43+11:00",
-   "films": 177
+   "fetched_at": "2026-12-18T08:44+11:00",
+   "films": 178
   },
   {
    "id": "orpheum",
@@ -106,26 +106,26 @@
    "group": "dune part three"
   },
   {
-   "title": "Werwulf",
+   "title": "The Debut",
    "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/werwulf",
+   "url": "https://www.ritzcinemas.com.au/movies/the-debut",
    "poster": "",
    "rating": "",
    "year": null,
    "coming_soon": true,
    "sessions": [],
-   "group": "werwulf"
+   "group": "the debut"
   },
   {
-   "title": "The Hunger Games: Sunrise on the Reaping",
+   "title": "Jumanji: Open World",
    "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/the-hunger-games-sunrise-on-the-reaping",
+   "url": "https://www.ritzcinemas.com.au/movies/jumanji-open-world",
    "poster": "",
    "rating": "",
    "year": null,
    "coming_soon": true,
    "sessions": [],
-   "group": "the hunger games sunrise on the reaping"
+   "group": "jumanji open world"
   },
   {
    "title": "It's a Wonderful Life",
@@ -260,17 +260,6 @@
    "group": "add reminder"
   },
   {
-   "title": "Jumanji: Open World",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/jumanji-open-world",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "jumanji open world"
-  },
-  {
    "title": "Add Reminder",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/api/movies/jumanji-open-world/reminder.ics",
@@ -302,17 +291,6 @@
    "coming_soon": true,
    "sessions": [],
    "group": "add reminder"
-  },
-  {
-   "title": "The Debut",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/the-debut",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "the debut"
   },
   {
    "title": "Add Reminder",
@@ -368,6 +346,17 @@
    "coming_soon": true,
    "sessions": [],
    "group": "add reminder"
+  },
+  {
+   "title": "Werwulf",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/werwulf",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "werwulf"
   },
   {
    "title": "Add Reminder",
@@ -901,6 +890,28 @@
    "title": "Add Reminder",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/api/movies/the-comeback-king/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "70mm Star Wars 1977",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/70mm-star-wars-1977",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "star wars 1977"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/70mm-star-wars-1977/reminder.ics",
    "poster": "",
    "rating": "",
    "year": null,
