@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-19T08:31+11:00",
+ "generated_at": "2026-12-20T07:50+11:00",
  "sources": [
   {
    "id": "ritz",
    "name": "Ritz Randwick",
    "short": "Ritz",
    "ok": true,
-   "fetched_at": "2026-12-19T08:31+11:00",
-   "films": 172
+   "fetched_at": "2026-12-20T07:50+11:00",
+   "films": 168
   },
   {
    "id": "orpheum",
@@ -126,50 +126,6 @@
    "coming_soon": true,
    "sessions": [],
    "group": "jumanji open world"
-  },
-  {
-   "title": "Kiss Kiss Bang Bang",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/kiss-kiss-bang-bang-2005",
-   "poster": "",
-   "rating": "",
-   "year": 2005,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "kiss kiss bang bang"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/kiss-kiss-bang-bang-2005/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
-  },
-  {
-   "title": "Meet Me In St Louis",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/meet-me-in-st-louis-1944",
-   "poster": "",
-   "rating": "",
-   "year": 1944,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "meet me in st louis"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/meet-me-in-st-louis-1944/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
   },
   {
    "title": "Love Actually",
