@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-21T08:01+11:00",
+ "generated_at": "2026-12-22T10:59+11:00",
  "sources": [
   {
    "id": "ritz",
    "name": "Ritz Randwick",
    "short": "Ritz",
    "ok": true,
-   "fetched_at": "2026-12-21T08:01+11:00",
-   "films": 168
+   "fetched_at": "2026-12-22T10:59+11:00",
+   "films": 166
   },
   {
    "id": "orpheum",
@@ -126,28 +126,6 @@
    "coming_soon": true,
    "sessions": [],
    "group": "jumanji open world"
-  },
-  {
-   "title": "Love Actually",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/love-actually-2003",
-   "poster": "",
-   "rating": "",
-   "year": 2003,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "love actually"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/love-actually-2003/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
   },
   {
    "title": "Add Reminder",
