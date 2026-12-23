@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-23T09:43+11:00",
+ "generated_at": "2026-12-24T09:31+11:00",
  "sources": [
   {
    "id": "ritz",
    "name": "Ritz Randwick",
    "short": "Ritz",
    "ok": true,
-   "fetched_at": "2026-12-23T09:42+11:00",
-   "films": 168
+   "fetched_at": "2026-12-24T09:30+11:00",
+   "films": 258
   },
   {
    "id": "orpheum",
@@ -678,6 +678,28 @@
    "group": "add reminder"
   },
   {
+   "title": "70mm Lawrence of Arabia",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/70mm-lawrence-of-arabia-1962",
+   "poster": "",
+   "rating": "",
+   "year": 1962,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "lawrence of arabia"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/70mm-lawrence-of-arabia-1962/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
    "title": "Met Opera: Samson et Dalila",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/met-opera-samson-et-dalila",
@@ -780,6 +802,28 @@
    "title": "Add Reminder",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/api/movies/the-comeback-king/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm Drive",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-drive-2011",
+   "poster": "",
+   "rating": "",
+   "year": 2011,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "drive"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-drive-2011/reminder.ics",
    "poster": "",
    "rating": "",
    "year": null,
@@ -912,6 +956,50 @@
    "title": "Add Reminder",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/api/movies/wife-and-dog/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm Funny Girl",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-funny-girl-1968",
+   "poster": "",
+   "rating": "",
+   "year": 1968,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "funny girl"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-funny-girl-1968/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm The Talented Mr. Ripley",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-the-talented-mr-ripley-1999",
+   "poster": "",
+   "rating": "",
+   "year": 1999,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "the talented mr ripley"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-the-talented-mr-ripley-1999/reminder.ics",
    "poster": "",
    "rating": "",
    "year": null,
@@ -1118,6 +1206,28 @@
    "group": "add reminder"
   },
   {
+   "title": "35mm The Wizard of Oz",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-the-wizard-of-oz-1939",
+   "poster": "",
+   "rating": "",
+   "year": 1939,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "the wizard of oz"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-the-wizard-of-oz-1939/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
    "title": "The Stranger",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/the-stranger-1946",
@@ -1228,6 +1338,28 @@
    "group": "add reminder"
   },
   {
+   "title": "35mm The Godfather",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-the-godfather-1972",
+   "poster": "",
+   "rating": "",
+   "year": 1972,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "the godfather"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-the-godfather-1972/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
    "title": "Met Opera: La Fanciulla del West",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/met-opera-la-fanciulla-del-west",
@@ -1286,6 +1418,28 @@
    "title": "Add Reminder",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/api/movies/the-neverending-story-1984/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm A.I. Artificial Intelligence",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-ai-artificial-intelligence-2001",
+   "poster": "",
+   "rating": "",
+   "year": 2001,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "a i artificial intelligence"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-ai-artificial-intelligence-2001/reminder.ics",
    "poster": "",
    "rating": "",
    "year": null,
@@ -1360,6 +1514,28 @@
    "group": "add reminder"
   },
   {
+   "title": "70mm Ben-Hur",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/70mm-ben-hur-1959",
+   "poster": "",
+   "rating": "",
+   "year": 1959,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "ben hur"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/70mm-ben-hur-1959/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
    "title": "De Gaulle: Libert\u00e9",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/de-gaulle-liberte",
@@ -1404,6 +1580,28 @@
    "group": "add reminder"
   },
   {
+   "title": "35mm Withnail & I",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-withnail-i-1987",
+   "poster": "",
+   "rating": "",
+   "year": 1987,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "withnail i"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-withnail-i-1987/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
    "title": "Monsters, Inc.",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/monsters-inc-2001",
@@ -1418,6 +1616,28 @@
    "title": "Add Reminder",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/api/movies/monsters-inc-2001/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm 28 Days Later",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-28-days-later-2002",
+   "poster": "",
+   "rating": "",
+   "year": 2002,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "28 days later"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-28-days-later-2002/reminder.ics",
    "poster": "",
    "rating": "",
    "year": null,
@@ -1492,6 +1712,50 @@
    "group": "add reminder"
   },
   {
+   "title": "35mm In The Mood For Love",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-in-the-mood-for-love-2000",
+   "poster": "",
+   "rating": "",
+   "year": 2000,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "in the mood for love"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-in-the-mood-for-love-2000/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm Alien",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-alien-1979",
+   "poster": "",
+   "rating": "",
+   "year": 1979,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "alien"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-alien-1979/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
    "title": "Hercules",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/hercules-1997",
@@ -1550,6 +1814,50 @@
    "title": "Add Reminder",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/api/movies/all-down-the-line-1989/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm Jurassic Park",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-jurassic-park-1993",
+   "poster": "",
+   "rating": "",
+   "year": 1993,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "jurassic park"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-jurassic-park-1993/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm Heat",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-heat-1995",
+   "poster": "",
+   "rating": "",
+   "year": 1995,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "heat"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-heat-1995/reminder.ics",
    "poster": "",
    "rating": "",
    "year": null,
@@ -1646,6 +1954,50 @@
    "group": "add reminder"
   },
   {
+   "title": "35mm Citizen Kane",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-citizen-kane-1941",
+   "poster": "",
+   "rating": "",
+   "year": 1941,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "citizen kane"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-citizen-kane-1941/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm Starship Troopers",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-starship-troopers-1997",
+   "poster": "",
+   "rating": "",
+   "year": 1997,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "starship troopers"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-starship-troopers-1997/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
    "title": "Beauty and the Beast",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/beauty-and-the-beast-1991",
@@ -1690,6 +2042,72 @@
    "group": "add reminder"
   },
   {
+   "title": "35mm Dead Poets Society",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-dead-poets-society-1989",
+   "poster": "",
+   "rating": "",
+   "year": 1989,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "dead poets society"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-dead-poets-society-1989/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm Happiness",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-happiness-1998",
+   "poster": "",
+   "rating": "",
+   "year": 1998,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "happiness"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-happiness-1998/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm Wake in Fright",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-wake-in-fright-1971",
+   "poster": "",
+   "rating": "",
+   "year": 1971,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "wake in fright"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-wake-in-fright-1971/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
    "title": "Paddington 2",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/paddington-2-2017",
@@ -1704,6 +2122,28 @@
    "title": "Add Reminder",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/api/movies/paddington-2-2017/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm Dial M for Murder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-dial-m-for-murder-1954",
+   "poster": "",
+   "rating": "",
+   "year": 1954,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "dial m for murder"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-dial-m-for-murder-1954/reminder.ics",
    "poster": "",
    "rating": "",
    "year": null,
@@ -1734,6 +2174,28 @@
    "group": "add reminder"
   },
   {
+   "title": "35mm Faster, Pussycat! Kill! Kill!",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-faster-pussycat-kill-kill-1965",
+   "poster": "",
+   "rating": "",
+   "year": 1965,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "faster pussycat kill kill"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-faster-pussycat-kill-kill-1965/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
    "title": "Met Opera: Otello",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/met-opera-otello",
@@ -1748,6 +2210,94 @@
    "title": "Add Reminder",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/api/movies/met-opera-otello/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm Happy Together",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-happy-together-1997",
+   "poster": "",
+   "rating": "",
+   "year": 1997,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "happy together"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-happy-together-1997/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm Catch Me If You Can",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-catch-me-if-you-can-2002",
+   "poster": "",
+   "rating": "",
+   "year": 2002,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "catch me if you can"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-catch-me-if-you-can-2002/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm Badlands",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-badlands-1973",
+   "poster": "",
+   "rating": "",
+   "year": 1973,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "badlands"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-badlands-1973/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm The Royal Tenenbaums",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-the-royal-tenenbaums-2001",
+   "poster": "",
+   "rating": "",
+   "year": 2001,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "the royal tenenbaums"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-the-royal-tenenbaums-2001/reminder.ics",
    "poster": "",
    "rating": "",
    "year": null,
@@ -1778,6 +2328,28 @@
    "group": "add reminder"
   },
   {
+   "title": "35mm Fight Club",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-fight-club-1999",
+   "poster": "",
+   "rating": "",
+   "year": 1999,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "fight club"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-fight-club-1999/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
    "title": "Ratatouille",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/ratatouille-2007",
@@ -1792,6 +2364,50 @@
    "title": "Add Reminder",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/api/movies/ratatouille-2007/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm Amelie",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-amelie-2001",
+   "poster": "",
+   "rating": "",
+   "year": 2001,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "amelie"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-amelie-2001/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm The Untouchables",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-the-untouchables-1987",
+   "poster": "",
+   "rating": "",
+   "year": 1987,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "the untouchables"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-the-untouchables-1987/reminder.ics",
    "poster": "",
    "rating": "",
    "year": null,
@@ -1822,6 +2438,50 @@
    "group": "add reminder"
   },
   {
+   "title": "70mm 2001: A Space Odyssey",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/70mm-2001-a-space-odyssey-1968",
+   "poster": "",
+   "rating": "",
+   "year": 1968,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "2001 a space odyssey"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/70mm-2001-a-space-odyssey-1968/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm Akira",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-akira-1988",
+   "poster": "",
+   "rating": "",
+   "year": 1988,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "akira"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-akira-1988/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
    "title": "The Goonies",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/the-goonies-1985",
@@ -1836,6 +2496,28 @@
    "title": "Add Reminder",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/api/movies/the-goonies-1985/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm Almost Famous",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-almost-famous-2000",
+   "poster": "",
+   "rating": "",
+   "year": 2000,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "almost famous"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-almost-famous-2000/reminder.ics",
    "poster": "",
    "rating": "",
    "year": null,
@@ -1866,6 +2548,94 @@
    "group": "add reminder"
   },
   {
+   "title": "35mm Blue Velvet",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-blue-velvet-1986",
+   "poster": "",
+   "rating": "",
+   "year": 1986,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "blue velvet"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-blue-velvet-1986/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm The Matrix",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-the-matrix-1999",
+   "poster": "",
+   "rating": "",
+   "year": 1999,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "the matrix"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-the-matrix-1999/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm Pulp Fiction",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-pulp-fiction-1994",
+   "poster": "",
+   "rating": "",
+   "year": 1994,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "pulp fiction"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-pulp-fiction-1994/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm Psycho",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-psycho-1960",
+   "poster": "",
+   "rating": "",
+   "year": 1960,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "psycho"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-psycho-1960/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
    "title": "Kiki's Delivery Service",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/kikis-delivery-service-1989",
@@ -1880,6 +2650,72 @@
    "title": "Add Reminder",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/api/movies/kikis-delivery-service-1989/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm Seven",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-seven-1995",
+   "poster": "",
+   "rating": "",
+   "year": 1995,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "seven"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-seven-1995/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm Scream",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-scream-1996",
+   "poster": "",
+   "rating": "",
+   "year": 1996,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "scream"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-scream-1996/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm Rosemary's Baby",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-rosemarys-baby-1968",
+   "poster": "",
+   "rating": "",
+   "year": 1968,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "rosemary s baby"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-rosemarys-baby-1968/reminder.ics",
    "poster": "",
    "rating": "",
    "year": null,
@@ -1910,6 +2746,28 @@
    "group": "add reminder"
   },
   {
+   "title": "35mm Cach\u00e9",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-cache-2005",
+   "poster": "",
+   "rating": "",
+   "year": 2005,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "cache"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-cache-2005/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
    "title": "The Emperor's New Groove",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/the-emperors-new-groove-2000",
@@ -1924,6 +2782,138 @@
    "title": "Add Reminder",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/api/movies/the-emperors-new-groove-2000/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm Gone with the Wind",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-gone-with-the-wind-1939",
+   "poster": "",
+   "rating": "",
+   "year": 1939,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "gone with the wind"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-gone-with-the-wind-1939/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm 24 Hour Party People",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-24-hour-party-people-2002",
+   "poster": "",
+   "rating": "",
+   "year": 2002,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "24 hour party people"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-24-hour-party-people-2002/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm Dog Day Afternoon",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-dog-day-afternoon-1975",
+   "poster": "",
+   "rating": "",
+   "year": 1975,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "dog day afternoon"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-dog-day-afternoon-1975/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm The Fifth Element",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-the-fifth-element-1997",
+   "poster": "",
+   "rating": "",
+   "year": 1997,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "the fifth element"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-the-fifth-element-1997/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm Boogie Nights",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-boogie-nights-1997",
+   "poster": "",
+   "rating": "",
+   "year": 1997,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "boogie nights"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-boogie-nights-1997/reminder.ics",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "add reminder"
+  },
+  {
+   "title": "35mm Eyes Wide Shut",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/35mm-eyes-wide-shut-1999",
+   "poster": "",
+   "rating": "",
+   "year": 1999,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "eyes wide shut"
+  },
+  {
+   "title": "Add Reminder",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/api/movies/35mm-eyes-wide-shut-1999/reminder.ics",
    "poster": "",
    "rating": "",
    "year": null,
