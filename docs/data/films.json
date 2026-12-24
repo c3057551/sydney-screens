@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-24T09:31+11:00",
+ "generated_at": "2026-12-25T09:27+11:00",
  "sources": [
   {
    "id": "ritz",
    "name": "Ritz Randwick",
    "short": "Ritz",
    "ok": true,
-   "fetched_at": "2026-12-24T09:30+11:00",
-   "films": 258
+   "fetched_at": "2026-12-25T09:26+11:00",
+   "films": 256
   },
   {
    "id": "orpheum",
@@ -84,28 +84,6 @@
  ],
  "films": [
   {
-   "title": "Avengers: Doomsday",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/avengers-doomsday",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "avengers doomsday"
-  },
-  {
-   "title": "Dune: Part Three",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/dune-part-three",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "dune part three"
-  },
-  {
    "title": "The Debut",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/the-debut",
@@ -128,26 +106,26 @@
    "group": "jumanji open world"
   },
   {
-   "title": "The Only Living Pickpocket in New York",
+   "title": "Avengers: Doomsday",
    "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/the-only-living-pickpocket-in-new-york",
+   "url": "https://www.ritzcinemas.com.au/movies/avengers-doomsday",
    "poster": "",
    "rating": "",
    "year": null,
    "coming_soon": true,
    "sessions": [],
-   "group": "the only living pickpocket in new york"
+   "group": "avengers doomsday"
   },
   {
-   "title": "Add Reminder",
+   "title": "Dune: Part Three",
    "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/the-only-living-pickpocket-in-new-york/reminder.ics",
+   "url": "https://www.ritzcinemas.com.au/movies/dune-part-three",
    "poster": "",
    "rating": "",
    "year": null,
    "coming_soon": true,
    "sessions": [],
-   "group": "add reminder"
+   "group": "dune part three"
   },
   {
    "title": "Add Reminder",
