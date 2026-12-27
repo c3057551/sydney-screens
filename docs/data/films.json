@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-27T08:20+11:00",
+ "generated_at": "2026-12-28T08:50+11:00",
  "sources": [
   {
    "id": "ritz",
    "name": "Ritz Randwick",
    "short": "Ritz",
    "ok": true,
-   "fetched_at": "2026-12-27T08:19+11:00",
+   "fetched_at": "2026-12-28T08:50+11:00",
    "films": 252
   },
   {
@@ -95,17 +95,6 @@
    "group": "the debut"
   },
   {
-   "title": "Jumanji: Open World",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/jumanji-open-world",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "jumanji open world"
-  },
-  {
    "title": "Dune: Part Three",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/dune-part-three",
@@ -115,6 +104,17 @@
    "coming_soon": true,
    "sessions": [],
    "group": "dune part three"
+  },
+  {
+   "title": "Jumanji: Open World",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/jumanji-open-world",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "jumanji open world"
   },
   {
    "title": "Avengers: Doomsday",
