@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-29T12:27+11:00",
+ "generated_at": "2026-12-30T10:01+11:00",
  "sources": [
   {
    "id": "ritz",
    "name": "Ritz Randwick",
    "short": "Ritz",
    "ok": true,
-   "fetched_at": "2026-12-29T12:26+11:00",
+   "fetched_at": "2026-12-30T10:00+11:00",
    "films": 251
   },
   {
@@ -95,17 +95,6 @@
    "group": "the debut"
   },
   {
-   "title": "Dune: Part Three",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/dune-part-three",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "dune part three"
-  },
-  {
    "title": "Werwulf",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/werwulf",
@@ -115,6 +104,17 @@
    "coming_soon": true,
    "sessions": [],
    "group": "werwulf"
+  },
+  {
+   "title": "Dune: Part Three",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/dune-part-three",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "dune part three"
   },
   {
    "title": "Jumanji: Open World",
