@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-28T08:50+11:00",
+ "generated_at": "2026-12-29T12:27+11:00",
  "sources": [
   {
    "id": "ritz",
    "name": "Ritz Randwick",
    "short": "Ritz",
    "ok": true,
-   "fetched_at": "2026-12-28T08:50+11:00",
-   "films": 252
+   "fetched_at": "2026-12-29T12:26+11:00",
+   "films": 251
   },
   {
    "id": "orpheum",
@@ -106,6 +106,17 @@
    "group": "dune part three"
   },
   {
+   "title": "Werwulf",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/werwulf",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "werwulf"
+  },
+  {
    "title": "Jumanji: Open World",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/jumanji-open-world",
@@ -115,17 +126,6 @@
    "coming_soon": true,
    "sessions": [],
    "group": "jumanji open world"
-  },
-  {
-   "title": "Avengers: Doomsday",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/avengers-doomsday",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "avengers doomsday"
   },
   {
    "title": "The Cat in the Hat",
@@ -170,17 +170,6 @@
    "coming_soon": true,
    "sessions": [],
    "group": "add reminder"
-  },
-  {
-   "title": "Werwulf",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/werwulf",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "werwulf"
   },
   {
    "title": "Add Reminder",
