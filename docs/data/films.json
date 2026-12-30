@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-30T10:01+11:00",
+ "generated_at": "2026-12-31T10:26+11:00",
  "sources": [
   {
    "id": "ritz",
    "name": "Ritz Randwick",
    "short": "Ritz",
    "ok": true,
-   "fetched_at": "2026-12-30T10:00+11:00",
-   "films": 251
+   "fetched_at": "2026-12-31T10:26+11:00",
+   "films": 249
   },
   {
    "id": "orpheum",
@@ -117,17 +117,6 @@
    "group": "dune part three"
   },
   {
-   "title": "Jumanji: Open World",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/jumanji-open-world",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "jumanji open world"
-  },
-  {
    "title": "The Cat in the Hat",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/the-cat-in-the-hat",
@@ -137,17 +126,6 @@
    "coming_soon": true,
    "sessions": [],
    "group": "the cat in the hat"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/the-cat-in-the-hat/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
   },
   {
    "title": "I Play Rocky",
