@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-31T10:26+11:00",
+ "generated_at": "2027-01-01T10:05+11:00",
  "sources": [
   {
    "id": "ritz",
    "name": "Ritz Randwick",
    "short": "Ritz",
    "ok": true,
-   "fetched_at": "2026-12-31T10:26+11:00",
-   "films": 249
+   "fetched_at": "2027-01-01T10:05+11:00",
+   "films": 246
   },
   {
    "id": "orpheum",
@@ -84,17 +84,6 @@
  ],
  "films": [
   {
-   "title": "The Debut",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/the-debut",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "the debut"
-  },
-  {
    "title": "Werwulf",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/werwulf",
@@ -104,6 +93,17 @@
    "coming_soon": true,
    "sessions": [],
    "group": "werwulf"
+  },
+  {
+   "title": "The Debut",
+   "cinema_id": "ritz",
+   "url": "https://www.ritzcinemas.com.au/movies/the-debut",
+   "poster": "",
+   "rating": "",
+   "year": null,
+   "coming_soon": true,
+   "sessions": [],
+   "group": "the debut"
   },
   {
    "title": "Dune: Part Three",
@@ -117,17 +117,6 @@
    "group": "dune part three"
   },
   {
-   "title": "The Cat in the Hat",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/movies/the-cat-in-the-hat",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "the cat in the hat"
-  },
-  {
    "title": "I Play Rocky",
    "cinema_id": "ritz",
    "url": "https://www.ritzcinemas.com.au/movies/i-play-rocky",
@@ -137,28 +126,6 @@
    "coming_soon": true,
    "sessions": [],
    "group": "i play rocky"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/i-play-rocky/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
-  },
-  {
-   "title": "Add Reminder",
-   "cinema_id": "ritz",
-   "url": "https://www.ritzcinemas.com.au/api/movies/werwulf/reminder.ics",
-   "poster": "",
-   "rating": "",
-   "year": null,
-   "coming_soon": true,
-   "sessions": [],
-   "group": "add reminder"
   },
   {
    "title": "Coward",
